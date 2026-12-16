@@ -1,0 +1,7 @@
+
+ultralytics
+gradio
+pandas
+matplotlib
+opencv-python-headless
+Pillow

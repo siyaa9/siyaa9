@@ -1,4 +1,4 @@
-
+import os
 import gradio as gr
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -115,4 +115,7 @@ with gr.Blocks(title="YOLOv8 Object Detection") as demo:
         ]
     )
 
-demo.launch()
+demo.launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 10000))
+)
